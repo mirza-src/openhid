@@ -1,0 +1,36 @@
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+**/build/
+app/.dart_tool/
+app/build/
+app/android/.gradle/
+app/android/local.properties
+app/android/app/debug/
+app/android/app/profile/
+app/android/app/release/
+app/ios/Pods/
+app/ios/.symlinks/
+app/ios/Flutter/Flutter.framework
+app/ios/Flutter/Flutter.podspec
+app/ios/Flutter/ephemeral/
+
+# Go
+host-receiver/openhid-receiver
+host-receiver/openhid-receiver.exe
+host-receiver/dist/
+
+# PlatformIO / ESP32
+firmware/esp32s3-bridge/.pio/
+
+# Nix / direnv / IDE
+.direnv/
+result
+result-*
+.vscode/
+.idea/
+*.iml
+.DS_Store
